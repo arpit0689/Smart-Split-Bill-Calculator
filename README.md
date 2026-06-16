@@ -2,7 +2,7 @@
 
 A modern and responsive bill-splitting application built with React and Vite that helps users divide expenses quickly and accurately. Whether you're splitting a restaurant bill, trip expenses, or shared household costs, this tool makes calculating everyone's share simple and hassle-free.
 
-
+ Live URL : https://smart-split-bill-calculator.vercel.app/
 How It Works
 Equal Split
 
